@@ -1,6 +1,17 @@
-   venv/
-   .venv/
-   __pycache__/
-   node_modules/
-   *.db__pycache__/
+# Dependencies (reinstall with npm install / pip install -r requirements.txt)
+node_modules/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
 *.py[cod]
+
+# Secrets - copy email_credentials.example.py instead
+src/backend/services/email_credentials.py
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
