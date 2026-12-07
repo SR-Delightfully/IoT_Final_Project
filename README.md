@@ -115,5 +115,5 @@ Then open the address Vite prints, usually http://localhost:5173.
 | --------------------- | --------------------------------------------------------------------------------------- |
 | Lucas Coveyduck       | Account, dashboard, products and user-role pages, DC motor control, membership card, QA |
 | Sabrina Robinson      | Project setup, frontend structure, database design, self-checkout page, loyalty ranking |
-| Waleed Muhammad Nazam | Backend API, MQTT temperature monitoring, checkout logic, login sessions, reports       |
-| Ehsan Hussain         | Email alert system, ESP32 MQTT code, BLE sensor (MSP01) integration                     |
+| Waleed Muhammad Nazam | Backend API, login sessions, reports                                                    |
+| Ehsan Hussain         | Email alert system, MQTT temperature monitoring, ESP32 MQTT code, BLE sensor integration|
