@@ -1,0 +1,7 @@
+# Python libraries for the backend (Raspberry Pi).
+# Install with:  pip3 install -r requirements.txt --break-system-packages
+# RPi.GPIO comes with Raspberry Pi OS; it is only needed on the Pi.
+paho-mqtt>=2.0
+imapclient
+pyserial
+RPi.GPIO; platform_machine == "aarch64" or platform_machine == "armv7l"
